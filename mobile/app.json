@@ -9,15 +9,30 @@
     "ios": {
       "supportsTablet": true,
       "infoPlist": {
-        "NSAppTransportSecurity": { "NSAllowsArbitraryLoads": true, "NSAllowsLocalNetworking": true },
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        },
         "NSLocalNetworkUsageDescription": "BananaGuard connects to the BananaGuard server on your laptop over the local Wi-Fi."
       }
     },
     "android": {
-      "package": "ph.edu.ustp.bananaguard",
-      "usesCleartextTraffic": true
+      "package": "ph.edu.ustp.bananaguard"
     },
-    "web": { "bundler": "metro" },
-    "plugins": ["expo-asset"]
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
   }
 }
