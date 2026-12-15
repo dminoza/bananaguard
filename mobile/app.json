@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "BananaGuard",
+    "slug": "bananaguard-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F4EA",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsArbitraryLoads": true, "NSAllowsLocalNetworking": true },
+        "NSLocalNetworkUsageDescription": "BananaGuard connects to the BananaGuard server on your laptop over the local Wi-Fi."
+      }
+    },
+    "android": {
+      "package": "ph.edu.ustp.bananaguard",
+      "usesCleartextTraffic": true
+    },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-asset"]
+  }
+}
